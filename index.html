@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>法克娛樂 FUCK Entertainment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ 星空 canvas（全頁固定背景） ══ -->
+  <canvas id="starfield"></canvas>
+
+  <!-- ══ SPLASH：全螢幕開場 ══ -->
+  <section class="splash" id="splash">
+    <div class="splash-bg-grid"></div>
+    <div class="splash-glow-top"></div>
+    <div class="splash-glow-bottom"></div>
+    <div class="splash-particles" id="particles"></div>
+
+    <div class="splash-content">
+      <div class="splash-tag">SINCE 2026 ／ TAIWAN</div>
+      <h1 class="splash-title">
+        <span class="splash-title-zh">法克娛樂</span>
+        <span class="splash-title-en">FUCK ENTERTAINMENT</span>
+      </h1>
+      <p class="splash-sub">頂級實況娛樂經紀公司　／　TOP TIER STREAMER AGENCY</p>
+      <div class="splash-divider">
+        <div class="splash-line"></div>
+        <div class="splash-diamond"></div>
+        <div class="splash-line"></div>
+      </div>
+      <div class="splash-scroll-hint">
+        <div class="scroll-arrow"></div>
+        <span>向下滑動</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 主內容 ══ -->
+  <main class="main-content" id="mainContent">
+
+    <!-- 核心成員 -->
+    <section class="card-section">
+      <div class="section-label reveal">
+        <h2><strong>主要實況主</strong>　ROSTER</h2>
+      </div>
+      <div class="streamers-grid" id="foundersGrid"></div>
+    </section>
+
+    <!-- 旗下實況主 -->
+    <section class="card-section">
+      <div class="section-label reveal">
+        <h2><strong>旗下實況主</strong>　ROSTER</h2>
+      </div>
+      <div class="streamers-grid" id="streamersGrid"></div>
+    </section>
+
+    <!-- 亂源 -->
+    <section class="card-section">
+      <div class="section-label reveal">
+        <h2><strong>亂源</strong>　VIEWER</h2>
+      </div>
+      <div class="streamers-grid" id="viewersGrid"></div>
+    </section>
+
+    <footer>© 2026 法克娛樂 FUCK ENTERTAINMENT &nbsp;／&nbsp; ALL RIGHTS RESERVED</footer>
+
+  </main>
+
+  <!-- ══ Modal ══ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-accent-bar" id="modalAccentBar"></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
